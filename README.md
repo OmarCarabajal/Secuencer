@@ -1,7 +1,8 @@
 ## 📜 Historia del proyecto
-Este juego forma parte de los juegos desarrollados originalmente entre 2017 y 2019. En 2026 quise sacarlo del baúl, pulir los detalles y liberarlo de forma pública.
+Este juego forma parte de los juegos desarrollados originalmente entre 2017 y 2019.
 
-# 🧮 Secuencer 1.0 Juego de memoria estilo retro en C
+
+##     Secuencer 1.0 Juego de memoria estilo retro en C
 
 Un videojuego de memoria desarrollado para la terminal de Linux utilizando la biblioteca **ncurses**, inspirado en el tradicional juego SIMON.
 
